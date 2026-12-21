@@ -28,23 +28,15 @@ Unity / C# を中心にゲーム開発を行っています。
 
 | 作品名 | ジャンル | 開発環境 | 担当 | Repository |
 | :--- | :--- | :--- | :--- | :--- |
-| 作品名① | タワーディフェンス / ローグライク | Unity / C# | メインプログラマー | [Repository](作品URL) |
-| 作品名② | ジャンル | Unity / C# | プログラマー | [Repository](作品URL) |
+| 作品名① | タワーディフェンス / ローグライク | Unity / C# | メインプログラマー | [TowerDefenseGame](https://github.com/pura55/TowerDefenseGame) |
+| 作品名② | インクリメンタル | Unity / C# | プログラマー | [はたらけ、さいぼーぐん](https://github.com/pura55/hatarake-saibogun) |
+| 作品名③ | ジャンル | C++ / DxLib | [アスター](https://github.com/pura55/Aster) |
 
 ### Personal Projects
 
 | 作品名 | ジャンル | 開発環境 | Repository |
 | :--- | :--- | :--- | :--- |
-| 作品名① | ジャンル | Unity / C# | [Repository](作品URL) |
-| 作品名② | ジャンル | C++ / DxLib | [Repository](作品URL) |
-
-### Technical Experiments
-
-| 技術・制作物 | 概要 | Repository |
-| :--- | :--- | :--- |
-| Mesh Explosion | メッシュのポリゴン分解演出 | [Repository](作品URL) |
-| Cinematic Camera | カメラ演出・制御システム | [Repository](作品URL) |
-| Animation System | アニメーション管理システム | [Repository](作品URL) |
+| 作品名① | ジャンル | OpenSiv3D / C++ | [Edit the Outcome](https://github.com/pura55/Edit-the-Outcome) |
 
 ## Development Interests
 
@@ -67,7 +59,6 @@ Unity / C# を中心にゲーム開発を行っています。
 ## Contact
 
 - X：[ @pura_ishizaki ](https://x.com/pura_ishizaki)
-
 ---
 
 Learn. Create. Iterate.
