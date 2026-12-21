@@ -30,7 +30,6 @@ Unity / C# を中心にゲーム開発を行っています。
 | :--- | :--- | :--- | :--- | :--- |
 | 魔物の大群が来るので聖樹を守っていたら、落石まで降ってきた件 | タワーディフェンス / ローグライク | Unity / C# | メインプログラマー | [TowerDefenseGame](https://github.com/pura55/TowerDefenseGame) |
 | はたらけ、さいぼーぐん | インクリメンタル | Unity / C# |メインプログラマー | [hatarake-saibogun](https://github.com/pura55/hatarake-saibogun) |
-| アスター | 2D脱出 / 謎解き| C++ / DxLib |プログラマー | [Aster](https://github.com/pura55/Aster) |
 
 ### Personal Projects
 
