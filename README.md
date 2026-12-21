@@ -28,15 +28,15 @@ Unity / C# を中心にゲーム開発を行っています。
 
 | 作品名 | ジャンル | 開発環境 | 担当 | Repository |
 | :--- | :--- | :--- | :--- | :--- |
-| 作品名① | タワーディフェンス / ローグライク | Unity / C# | メインプログラマー | [TowerDefenseGame](https://github.com/pura55/TowerDefenseGame) |
-| 作品名② | インクリメンタル | Unity / C# | プログラマー | [はたらけ、さいぼーぐん](https://github.com/pura55/hatarake-saibogun) |
-| 作品名③ | ジャンル | C++ / DxLib | [アスター](https://github.com/pura55/Aster) |
+| 魔物の大群が来るので聖樹を守っていたら、落石まで降ってきた件 | タワーディフェンス / ローグライク | Unity / C# | メインプログラマー | [TowerDefenseGame](https://github.com/pura55/TowerDefenseGame) |
+| はたらけ、さいぼーぐん | インクリメンタル | Unity / C# |メインプログラマー | [hatarake-saibogun](https://github.com/pura55/hatarake-saibogun) |
+| アスター | 2D脱出 / 謎解き| C++ / DxLib |プログラマー | [Aster](https://github.com/pura55/Aster) |
 
 ### Personal Projects
 
 | 作品名 | ジャンル | 開発環境 | Repository |
 | :--- | :--- | :--- | :--- |
-| 作品名① | ジャンル | OpenSiv3D / C++ | [Edit the Outcome](https://github.com/pura55/Edit-the-Outcome) |
+| Edit the Outcome | ターン制バトルシミュレーション | OpenSiv3D / C++ | [Edit the Outcome](https://github.com/pura55/Edit-the-Outcome) |
 
 ## Development Interests
 
